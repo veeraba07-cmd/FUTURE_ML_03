@@ -1,0 +1,44 @@
+TASK 3: RESUME SCREENING SYSTEM RESULTS
+=======================================
+
+1. Overall Classification Accuracy: 97.93%
+
+2. Sample Ranking (Job: Data Scientist):
+   Rank 1: Category: Data Science | Score: 0.2883
+   Rank 2: Category: Data Science | Score: 0.2883
+   Rank 3: Category: Data Science | Score: 0.2883
+   Rank 4: Category: Data Science | Score: 0.2883
+   Rank 5: Category: Data Science | Score: 0.2731
+
+3. Detailed Classification Report:
+                           precision    recall  f1-score   support
+
+                 Advocate       1.00      1.00      1.00         3
+                     Arts       1.00      1.00      1.00         6
+       Automation Testing       1.00      1.00      1.00         5
+               Blockchain       1.00      1.00      1.00         7
+         Business Analyst       1.00      1.00      1.00         4
+           Civil Engineer       1.00      1.00      1.00         9
+             Data Science       0.75      0.60      0.67         5
+                 Database       1.00      0.88      0.93         8
+          DevOps Engineer       1.00      0.93      0.96        14
+         DotNet Developer       1.00      1.00      1.00         5
+            ETL Developer       1.00      1.00      1.00         7
+   Electrical Engineering       1.00      1.00      1.00         6
+                       HR       1.00      1.00      1.00        12
+                   Hadoop       1.00      1.00      1.00         4
+       Health and fitness       1.00      1.00      1.00         7
+           Java Developer       1.00      1.00      1.00        15
+      Mechanical Engineer       1.00      1.00      1.00         8
+Network Security Engineer       1.00      1.00      1.00         3
+       Operations Manager       1.00      1.00      1.00        12
+                      PMO       0.88      1.00      0.93         7
+         Python Developer       1.00      1.00      1.00        10
+            SAP Developer       0.78      1.00      0.88         7
+                    Sales       1.00      1.00      1.00         8
+                  Testing       1.00      1.00      1.00        16
+            Web Designing       1.00      1.00      1.00         5
+
+                 accuracy                           0.98       193
+                macro avg       0.98      0.98      0.97       193
+             weighted avg       0.98      0.98      0.98       193
